@@ -4,24 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Redirecting — Shahriyar Sojib Hasan</title>
-  <meta name="description" content="Official personal website of Shahriyar Sojib Hasan." />
+  <meta name="description" content="Personal website of Shahriyar Sojib Hasan." />
   <meta name="author" content="Shahriyar Sojib Hasan" />
   <meta name="application-name" content="Shahriyar Sojib Hasan" />
   <meta name="apple-mobile-web-app-title" content="Shahriyar Sojib Hasan" />
 
   <!-- Search Engine Directives -->
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="https://shahriyarsojibhasan.top/projects/" />
-  <link rel="alternate" hreflang="x-default" href="https://shahriyarsojibhasan.top/" />
-  <link rel="alternate" hreflang="en" href="https://shahriyarsojibhasan.top/" />
-  <link rel="alternate" hreflang="bn" href="https://shahriyarsojibhasan.top/" />
+  <link rel="alternate" hreflang="x-default" href="https://shahriyarsojibhasan.top/projects/" />
+  <link rel="alternate" hreflang="en" href="https://shahriyarsojibhasan.top/projects/" />
+  <link rel="alternate" hreflang="bn" href="https://shahriyarsojibhasan.top/projects/" />
   <link rel="alternate" type="text/plain" href="https://shahriyarsojibhasan.top/llms.txt" title="LLM Knowledge Manifest" />
 
   <!-- Open Graph / Social Media -->
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Shahriyar Sojib Hasan" />
   <meta property="og:title" content="Redirecting — Shahriyar Sojib Hasan" />
-  <meta property="og:description" content="Official personal website of Shahriyar Sojib Hasan." />
+  <meta property="og:description" content="Personal website of Shahriyar Sojib Hasan." />
   <meta property="og:url" content="https://shahriyarsojibhasan.top/projects/" />
   <meta property="og:image" content="https://shahriyarsojibhasan.top/assets/shahriyar-avatar-dotted.png" />
   <meta property="og:image:width" content="1024" />
@@ -33,7 +33,7 @@
   <meta name="twitter:site" content="@shahriyarsojib_" />
   <meta name="twitter:creator" content="@shahriyarsojib_" />
   <meta name="twitter:title" content="Redirecting — Shahriyar Sojib Hasan" />
-  <meta name="twitter:description" content="Official personal website of Shahriyar Sojib Hasan." />
+  <meta name="twitter:description" content="Personal website of Shahriyar Sojib Hasan." />
   <meta name="twitter:image" content="https://shahriyarsojibhasan.top/assets/shahriyar-avatar-dotted.png" />
 
   <!-- Preserved Multi-Resolution Favicon Suite -->
@@ -51,7 +51,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Connected Schema.org JSON-LD Entity Graph -->
+  <!-- Connected Schema.org JSON-LD Entity Graph (Person + ProfilePage + Artist + Organization + WebSite) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,6 +73,9 @@
         ],
         "description": "Bangladeshi developer, writer, entrepreneur, independent music artist, YouTube creator, and founder of Shahriyar Labs building web apps, Android apps, and practical AI tools.",
         "url": "https://shahriyarsojibhasan.top/",
+        "mainEntityOfPage": {
+          "@id": "https://shahriyarsojibhasan.top/#profilepage"
+        },
         "image": {
           "@type": "ImageObject",
           "@id": "https://shahriyarsojibhasan.top/#avatar",
@@ -98,12 +101,20 @@
           "YouTube Creator",
           "Founder of Shahriyar Labs"
         ],
+        "knowsLanguage": ["bn", "en", "hi"],
         "affiliation": {
+          "@id": "https://shahriyarlabs.web.app/#organization"
+        },
+        "worksFor": {
           "@id": "https://shahriyarlabs.web.app/#organization"
         },
         "nationality": {
           "@type": "Country",
           "name": "Bangladesh"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Bogura, Bangladesh"
         },
         "address": {
           "@type": "PostalAddress",
@@ -123,6 +134,7 @@
           "Cloudflare Workers",
           "Creative Writing & Poetry",
           "Independent Music Production",
+          "Acoustic Vocals",
           "Linux Systems",
           "Cybersecurity & OSINT Research",
           "Blockchain & Crypto Analytics Research",
@@ -131,13 +143,41 @@
         "sameAs": [
           "https://github.com/shahriyarsojibhasan",
           "https://www.youtube.com/@shahriyarsojibhasan",
+          "https://www.youtube.com/channel/UCUJ720FHLbYMbqOE7rmbY6A",
           "https://www.amazon.com/author/shahriyarsojibhasan",
+          "https://www.amazon.com/stores/Shahriyar-Sojib-Hasan/author/B0HSFML2PB",
           "https://x.com/shahriyarsojib_",
           "https://www.instagram.com/shahriyarsojibhasan/",
           "https://www.facebook.com/shahriyarsojibhasan",
           "https://www.linkedin.com/in/shahriyarsojibhasan",
           "https://www.tiktok.com/@shahriyarsojibhasan",
           "https://t.me/shahriyarsojibhasan"
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://shahriyarsojibhasan.top/#profilepage",
+        "url": "https://shahriyarsojibhasan.top/",
+        "name": "Shahriyar Sojib Hasan",
+        "isPartOf": { "@id": "https://shahriyarsojibhasan.top/#website" },
+        "mainEntity": { "@id": "https://shahriyarsojibhasan.top/#person" },
+        "dateCreated": "2020-01-01",
+        "dateModified": "2026-12-07"
+      },
+      {
+        "@type": "MusicGroup",
+        "@id": "https://shahriyarsojibhasan.top/media/#artist",
+        "name": "Shahriyar Sojib Hasan",
+        "alternateName": ["শাহরিয়ার সজিব হাসান"],
+        "url": "https://shahriyarsojibhasan.top/media/",
+        "genre": ["Acoustic", "Indie", "Pop"],
+        "description": "Independent music artist and vocalist from Bogura, Bangladesh recording acoustic performances and preparing original releases.",
+        "image": { "@id": "https://shahriyarsojibhasan.top/#avatar" },
+        "founder": { "@id": "https://shahriyarsojibhasan.top/#person" },
+        "member": { "@id": "https://shahriyarsojibhasan.top/#person" },
+        "sameAs": [
+          "https://www.youtube.com/@shahriyarsojibhasan",
+          "https://www.youtube.com/channel/UCUJ720FHLbYMbqOE7rmbY6A"
         ]
       },
       {
@@ -211,12 +251,34 @@
       }
     }(window.location));
   </script>
-  <script type="module" crossorigin src="/assets/index-Cun_tiF7.js"></script>
+  <script type="module" crossorigin src="/assets/index-q_Q422gP.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/react-vendor-DrOqXlpd.js">
   <link rel="stylesheet" crossorigin href="/assets/index-CuVKb9Cn.css">
+  <meta http-equiv="refresh" content="0;url=/projects/#shahriyar-labs" />
 </head>
 <body>
-  <div id="root"></div>
+  
+  <div id="root"><div style="min-height:100vh;background:#050507;color:#fdf2f4;font-family:system-ui,-apple-system,sans-serif">
+    <header style="padding:18px 24px;border-bottom:1px solid rgba(255,255,255,0.08);background:#070608">
+      <nav aria-label="Main Navigation" style="max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+        <a href="/" style="color:#fdf2f4;font-weight:700;text-decoration:none">Shahriyar Sojib Hasan</a>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;font-size:14px">
+          <a href="/" style="color:#e2cbd0;text-decoration:none">Overview</a>
+          <a href="/about/" style="color:#e2cbd0;text-decoration:none">About</a>
+          <a href="/skills/" style="color:#e2cbd0;text-decoration:none">Skills</a>
+          <a href="/projects/" style="color:#e2cbd0;text-decoration:none">Projects</a>
+          <a href="/books/" style="color:#e2cbd0;text-decoration:none">Books</a>
+          <a href="/media/" style="color:#e2cbd0;text-decoration:none">Media</a>
+          <a href="/contact/" style="color:#e2cbd0;text-decoration:none">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main style="max-width:1120px;margin:0 auto;padding:40px 24px;line-height:1.65"><p>Redirecting to <a href="/projects/#shahriyar-labs" style="color:#ff334b">https://shahriyarsojibhasan.top/projects/</a>...</p>
+    </main>
+    <footer style="max-width:1180px;margin:48px auto 0;padding:24px;border-top:1px solid rgba(255,255,255,0.08);color:#a88d94;font-size:13px">
+      <p>&copy; 2020&ndash;2026 Shahriyar Sojib Hasan &middot; Bogura, Bangladesh &middot; <a href="/privacy-policy/" style="color:#e2cbd0">Privacy Policy</a> &middot; <a href="/sitemap.xml" style="color:#e2cbd0">Sitemap</a></p>
+    </footer>
+  </div></div>
 
   <!-- Background Particle Network Canvas -->
   <canvas id="meshCanvas" aria-hidden="true"></canvas>

@@ -20,8 +20,8 @@
   <!-- Open Graph / Social Media -->
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Shahriyar Sojib Hasan" />
-  <meta property="og:title" content="Shahriyar Sojib Hasan — Developer, Writer, Entrepreneur, Music Artist &amp; Founder" />
-  <meta property="og:description" content="Personal website of Shahriyar Sojib Hasan: developer, writer, entrepreneur, Amazon author, independent music artist, and founder of Shahriyar Labs." />
+  <meta property="og:title" content="Shahriyar Sojib Hasan — Developer, Writer, Entrepreneur &amp; Founder" />
+  <meta property="og:description" content="Personal website of Shahriyar Sojib Hasan — Bangladeshi developer, writer, entrepreneur, independent music artist, YouTube creator, and founder of Shahriyar Labs." />
   <meta property="og:url" content="https://shahriyarsojibhasan.top/" />
   <meta property="og:image" content="https://shahriyarsojibhasan.top/assets/shahriyar-avatar-dotted.png" />
   <meta property="og:image:width" content="1024" />
@@ -32,8 +32,8 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@shahriyarsojib_" />
   <meta name="twitter:creator" content="@shahriyarsojib_" />
-  <meta name="twitter:title" content="Shahriyar Sojib Hasan — Developer, Writer, Entrepreneur, Music Artist &amp; Founder" />
-  <meta name="twitter:description" content="Personal website of Shahriyar Sojib Hasan: developer, writer, entrepreneur, Amazon author, independent music artist, and founder of Shahriyar Labs." />
+  <meta name="twitter:title" content="Shahriyar Sojib Hasan — Developer, Writer, Entrepreneur &amp; Founder" />
+  <meta name="twitter:description" content="Personal website of Shahriyar Sojib Hasan — Bangladeshi developer, writer, entrepreneur, independent music artist, YouTube creator, and founder of Shahriyar Labs." />
   <meta name="twitter:image" content="https://shahriyarsojibhasan.top/assets/shahriyar-avatar-dotted.png" />
 
   <!-- Preserved Multi-Resolution Favicon Suite -->
@@ -51,7 +51,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Connected Schema.org JSON-LD Entity Graph -->
+  <!-- Connected Schema.org JSON-LD Entity Graph (Person + ProfilePage + Artist + Organization + WebSite) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,6 +73,9 @@
         ],
         "description": "Bangladeshi developer, writer, entrepreneur, independent music artist, YouTube creator, and founder of Shahriyar Labs building web apps, Android apps, and practical AI tools.",
         "url": "https://shahriyarsojibhasan.top/",
+        "mainEntityOfPage": {
+          "@id": "https://shahriyarsojibhasan.top/#profilepage"
+        },
         "image": {
           "@type": "ImageObject",
           "@id": "https://shahriyarsojibhasan.top/#avatar",
@@ -98,12 +101,20 @@
           "YouTube Creator",
           "Founder of Shahriyar Labs"
         ],
+        "knowsLanguage": ["bn", "en", "hi"],
         "affiliation": {
+          "@id": "https://shahriyarlabs.web.app/#organization"
+        },
+        "worksFor": {
           "@id": "https://shahriyarlabs.web.app/#organization"
         },
         "nationality": {
           "@type": "Country",
           "name": "Bangladesh"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Bogura, Bangladesh"
         },
         "address": {
           "@type": "PostalAddress",
@@ -123,6 +134,7 @@
           "Cloudflare Workers",
           "Creative Writing & Poetry",
           "Independent Music Production",
+          "Acoustic Vocals",
           "Linux Systems",
           "Cybersecurity & OSINT Research",
           "Blockchain & Crypto Analytics Research",
@@ -131,13 +143,41 @@
         "sameAs": [
           "https://github.com/shahriyarsojibhasan",
           "https://www.youtube.com/@shahriyarsojibhasan",
+          "https://www.youtube.com/channel/UCUJ720FHLbYMbqOE7rmbY6A",
           "https://www.amazon.com/author/shahriyarsojibhasan",
+          "https://www.amazon.com/stores/Shahriyar-Sojib-Hasan/author/B0HSFML2PB",
           "https://x.com/shahriyarsojib_",
           "https://www.instagram.com/shahriyarsojibhasan/",
           "https://www.facebook.com/shahriyarsojibhasan",
           "https://www.linkedin.com/in/shahriyarsojibhasan",
           "https://www.tiktok.com/@shahriyarsojibhasan",
           "https://t.me/shahriyarsojibhasan"
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://shahriyarsojibhasan.top/#profilepage",
+        "url": "https://shahriyarsojibhasan.top/",
+        "name": "Shahriyar Sojib Hasan",
+        "isPartOf": { "@id": "https://shahriyarsojibhasan.top/#website" },
+        "mainEntity": { "@id": "https://shahriyarsojibhasan.top/#person" },
+        "dateCreated": "2020-01-01",
+        "dateModified": "2026-12-07"
+      },
+      {
+        "@type": "MusicGroup",
+        "@id": "https://shahriyarsojibhasan.top/media/#artist",
+        "name": "Shahriyar Sojib Hasan",
+        "alternateName": ["শাহরিয়ার সজিব হাসান"],
+        "url": "https://shahriyarsojibhasan.top/media/",
+        "genre": ["Acoustic", "Indie", "Pop"],
+        "description": "Independent music artist and vocalist from Bogura, Bangladesh recording acoustic performances and preparing original releases.",
+        "image": { "@id": "https://shahriyarsojibhasan.top/#avatar" },
+        "founder": { "@id": "https://shahriyarsojibhasan.top/#person" },
+        "member": { "@id": "https://shahriyarsojibhasan.top/#person" },
+        "sameAs": [
+          "https://www.youtube.com/@shahriyarsojibhasan",
+          "https://www.youtube.com/channel/UCUJ720FHLbYMbqOE7rmbY6A"
         ]
       },
       {
@@ -211,12 +251,61 @@
       }
     }(window.location));
   </script>
-  <script type="module" crossorigin src="/assets/index-Cun_tiF7.js"></script>
+  <script type="module" crossorigin src="/assets/index-q_Q422gP.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/react-vendor-DrOqXlpd.js">
   <link rel="stylesheet" crossorigin href="/assets/index-CuVKb9Cn.css">
 </head>
 <body>
-  <div id="root"></div>
+  
+  <div id="root"><div style="min-height:100vh;background:#050507;color:#fdf2f4;font-family:system-ui,-apple-system,sans-serif">
+    <header style="padding:18px 24px;border-bottom:1px solid rgba(255,255,255,0.08);background:#070608">
+      <nav aria-label="Main Navigation" style="max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+        <a href="/" style="color:#fdf2f4;font-weight:700;text-decoration:none">Shahriyar Sojib Hasan</a>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;font-size:14px">
+          <a href="/" style="color:#e2cbd0;text-decoration:none">Overview</a>
+          <a href="/about/" style="color:#e2cbd0;text-decoration:none">About</a>
+          <a href="/skills/" style="color:#e2cbd0;text-decoration:none">Skills</a>
+          <a href="/projects/" style="color:#e2cbd0;text-decoration:none">Projects</a>
+          <a href="/books/" style="color:#e2cbd0;text-decoration:none">Books</a>
+          <a href="/media/" style="color:#e2cbd0;text-decoration:none">Media</a>
+          <a href="/contact/" style="color:#e2cbd0;text-decoration:none">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main style="max-width:1120px;margin:0 auto;padding:40px 24px;line-height:1.65">
+      <h1>Shahriyar Sojib Hasan (শাহরিয়ার সজিব হাসান)</h1>
+      <p><strong>Developer, Writer, Entrepreneur, Music Artist and Founder</strong> &mdash; Bogura, Bangladesh</p>
+      <p>I build web applications, Android apps, and practical AI tools from Bogura, Bangladesh. Writing code since 2020, I founded Shahriyar Labs to ship independent products like Relicx and Shahriyar Tools. Outside of software, I publish books on Amazon, record acoustic music on YouTube, and explore Linux, security, and blockchain systems.</p>
+      <section>
+        <h2>Featured Projects</h2>
+        <ul>
+          <li><a href="/projects/relicx/" style="color:#ff334b">Relicx (The Last Relic) — Choice-Driven Fantasy RPG &amp; Language Game</a> &mdash; A choice-driven fantasy text RPG built under Shahriyar Labs that blends atmospheric storytelling with interactive English vocabulary and reading quests.</li>
+          <li><a href="/projects/shahriyar-tools/" style="color:#ff334b">Shahriyar Tools — 15+ Free Client-Side Web Utilities</a> &mdash; A curated directory of 15+ privacy-first web utilities for developers, creators, students, and small businesses — running 100% locally in the browser.</li>
+          <li><a href="/projects/resultsniper-bd/" style="color:#ff334b">RESULTSNIPER-BD — Education Board Result Checker &amp; Marksheet Tool</a> &mdash; A fast web utility for checking Bangladesh Education Board results with subject-wise marks, EIIN lookup, and verifiable 1-page printable marksheets.</li>
+          <li><a href="/projects/duovista-pdf-viewer/" style="color:#ff334b">DUOVISTA-PDF-VIEWER — Split-Screen Dual PDF Study Viewer</a> &mdash; A dual-pane PDF reader and Chrome MV3 extension built for comparing question papers and answer sheets side by side with zero server uploads.</li>
+          <li><a href="/projects/wifi-charger-controller/" style="color:#ff334b">WIFI-CHARGER-CONTROLLER — Smart IoT Battery Charger &amp; Mobile App</a> &mdash; A practical IoT battery charger controller pairing NodeMCU ESP8266 firmware and relay cutoff safety with Flutter Web and Kotlin Android control apps.</li>
+          <li><a href="/projects/shahriyar-live-tv/" style="color:#ff334b">SHAHRIYAR-LIVE-TV — Open-Source Web &amp; Edge IPTV Player</a> &mdash; An open-source IPTV playlist aggregator and Cloudflare Workers web player for public Bangladeshi television streams.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Shahriyar Labs</h2>
+        <p>Shahriyar Labs is my independent game and software studio in Bogura, Bangladesh. It operates as its own studio for story-driven Android games like Relicx (The Last Relic) and browser tools such as Shahriyar Tools. <a href="https://shahriyarlabs.web.app/" style="color:#ff334b">https://shahriyarlabs.web.app/</a></p>
+      </section>
+      <section>
+        <h2>Books &amp; Writing</h2>
+        <p>Writing sits right beside software in my routine — from quiet late-night poetry published on Amazon to practical notes on building tools.</p>
+        <p><a href="https://www.amazon.com/dp/B0HCZ18S1J" style="color:#ff334b">इंतज़ार का आसमान (प्यार की कविताएँ)</a> (Kindle Edition, ASIN: B0HCZ18S1J) &mdash; <a href="https://www.amazon.com/author/shahriyarsojibhasan" style="color:#e2cbd0">Amazon Author Page</a></p>
+      </section>
+      <section>
+        <h2>Music &amp; YouTube</h2>
+        <p>Outside software, I record stripped-back acoustic covers and work on original melodies at home. My music is still in the independent preparation phase — nothing has been sent to streaming distributors yet.</p>
+        <p><a href="https://www.youtube.com/@shahriyarsojibhasan" style="color:#ff334b">YouTube (@shahriyarsojibhasan)</a> &middot; <a href="/media/" style="color:#e2cbd0">Music &amp; Videos</a></p>
+      </section>
+    </main>
+    <footer style="max-width:1180px;margin:48px auto 0;padding:24px;border-top:1px solid rgba(255,255,255,0.08);color:#a88d94;font-size:13px">
+      <p>&copy; 2020&ndash;2026 Shahriyar Sojib Hasan &middot; Bogura, Bangladesh &middot; <a href="/privacy-policy/" style="color:#e2cbd0">Privacy Policy</a> &middot; <a href="/sitemap.xml" style="color:#e2cbd0">Sitemap</a></p>
+    </footer>
+  </div></div>
 
   <!-- Background Particle Network Canvas -->
   <canvas id="meshCanvas" aria-hidden="true"></canvas>
