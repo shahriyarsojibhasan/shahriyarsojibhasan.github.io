@@ -1,0 +1,108 @@
+{
+  "name": "Shahriyar Sojib Hasan",
+  "bengaliName": "শাহরিয়ার সজিব হাসান",
+  "tagline": "Developer, Writer, Entrepreneur, Music Artist and Founder",
+  "shortSubtitle": "Building software, AI tools, Android apps, books, and independent media from Bogura, Bangladesh.",
+  "location": "Bogura, Bangladesh",
+  "timezone": "UTC+6",
+  "email": "hello@shahriyarsojibhasan.top",
+  "phone": "+8809638779123",
+  "website": "https://shahriyarsojibhasan.top/",
+  "codingSince": 2020,
+  "heroBadge": "Bogura, Bangladesh",
+  "heroSummary": "I build web applications, Android apps, and practical AI tools from Bogura, Bangladesh. Writing code since 2020, I founded Shahriyar Labs to ship independent products like Relicx and Shahriyar Tools. Outside of software, I publish books on Amazon, record acoustic music on YouTube, and explore Linux, security, and blockchain systems.",
+  "aboutHeadline": "From taking apart circuits to building independent software and creative work",
+  "aboutLead": "Developer, writer, entrepreneur, music artist, and founder of Shahriyar Labs based in Bogura, Bangladesh.",
+  "aboutParagraphs": [
+    "My habit of figuring out how things work started around age seven or eight, opening old household electronics and tracing wires just to see why something stopped working. That same curiosity carried directly into programming when I wrote my first code in 2020.",
+    "Most of my time goes into building and shipping independent software: full-stack web apps, Android builds, and practical AI-assisted tools. Through Shahriyar Labs, my small studio and venture, I work on story-driven mobile games like Relicx alongside free browser utilities at Shahriyar Tools and ResultSniper-BD.",
+    "Outside engineering, I write poetry and technical notes with books published on Amazon, record unplugged acoustic covers on YouTube (@shahriyarsojibhasan) while preparing original music, and spend spare hours studying Linux, ethical cybersecurity, OSINT, and blockchain systems.",
+    "I like building tools that stay fast, honest, and genuinely useful rather than chasing noise."
+  ],
+  "quote": "Build useful things, stay honest about what is shipped versus what is still in progress, and keep learning across code, hardware, writing, and sound.",
+  "whatIDo": [
+    {
+      "id": "software-dev",
+      "title": "Software & AI Tools",
+      "badge": "Shipped",
+      "type": "professional",
+      "icon": "web",
+      "description": "TypeScript/React web apps, Python backends, Android apps, and practical AI workflows built for everyday speed."
+    },
+    {
+      "id": "entrepreneurship",
+      "title": "Ventures — Shahriyar Labs",
+      "badge": "Founder",
+      "type": "professional",
+      "icon": "layers",
+      "description": "Running Shahriyar Labs independently to ship Relicx, Shahriyar Tools, and small focused software products."
+    },
+    {
+      "id": "writing-publishing",
+      "title": "Books & Writing",
+      "badge": "Amazon Author",
+      "type": "creative",
+      "icon": "menu_book",
+      "description": "Contemporary poetry published on Amazon alongside practical notes on software and independent building."
+    },
+    {
+      "id": "music-youtube",
+      "title": "Music & YouTube",
+      "badge": "@shahriyarsojibhasan",
+      "type": "creative",
+      "icon": "music_note",
+      "description": "Recording acoustic cover sessions on YouTube while preparing original independent music before streaming distribution."
+    },
+    {
+      "id": "security-research",
+      "title": "Security, OSINT & Blockchain",
+      "badge": "Research",
+      "type": "research",
+      "icon": "shield",
+      "description": "Ongoing hands-on learning in Debian, Arch, and Kali Linux, ethical security labs, OSINT, and blockchain analytics."
+    }
+  ],
+  "organization": {
+    "id": "https://shahriyarlabs.web.app/#organization",
+    "name": "Shahriyar Labs",
+    "role": "Founder & Lead Developer",
+    "tagline": "Independent Software & Game Studio",
+    "website": "https://shahriyarlabs.web.app/",
+    "logo": "https://shahriyarlabs.web.app/studio-logo.png",
+    "banner": "https://shahriyarlabs.web.app/studio-banner.webp",
+    "email": "shahriyarlabs@gmail.com",
+    "playConsoleDeveloperId": "7840624078872368280",
+    "playConsoleUrl": "https://play.google.com/store/apps/dev?id=7840624078872368280",
+    "description": "Shahriyar Labs is my independent game and software studio in Bogura, Bangladesh. It operates as its own studio for story-driven Android games like Relicx (The Last Relic) and browser tools such as Shahriyar Tools."
+  },
+  "journey": [
+    {
+      "year": "Childhood (Age 7–8)",
+      "badge": "Hardware",
+      "title": "Electronics & Circuits",
+      "description": "Opened broken gadgets, wired small circuits, and learned how everyday electronics worked from the inside.",
+      "highlights": ["Circuits", "Hardware", "Troubleshooting"]
+    },
+    {
+      "year": "2020",
+      "badge": "First Code",
+      "title": "Programming & Web Foundations",
+      "description": "Wrote my first HTML, CSS, JavaScript, and Python scripts to solve small everyday problems on my own machine.",
+      "highlights": ["Python", "Web Basics", "Linux Terminal"]
+    },
+    {
+      "year": "2022 – 2025",
+      "badge": "Open Source",
+      "title": "GitHub, Linux & Networking",
+      "description": "Started publishing projects on GitHub, working daily across Debian, Arch, and Kali Linux, setting up MikroTik routers, and repairing phones and laptops.",
+      "highlights": ["GitHub", "Linux & Kali", "MikroTik", "Diagnostics"]
+    },
+    {
+      "year": "2026 – Present",
+      "badge": "Ventures & Creative",
+      "title": "Shahriyar Labs, AI Building & Publishing",
+      "description": "Building independent products under Shahriyar Labs (Relicx, Shahriyar Tools), working with AI-assisted engineering, publishing on Amazon, and recording acoustic sessions on YouTube.",
+      "highlights": ["Shahriyar Labs", "AI Tools", "Amazon Books", "YouTube & Music"]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "building-privacy-first-browser-tools",
+    "slug": "building-privacy-first-browser-tools",
+    "title": "Why Shahriyar Tools Runs Completely Inside the Browser",
+    "date": "2026-11-28",
+    "category": "Web Engineering",
+    "readingTime": "3 min read",
+    "summary": "Most everyday web utilities upload private files to unknown servers. Here is why Shahriyar Tools and DuoVista keep every calculation and export local.",
+    "content": [
+      "Whenever I needed a quick PDF split view, a Bengali poster export, or a simple ledger layout, almost every online tool required an account, uploaded my files to a remote server, or locked basic exports behind a paywall.",
+      "With DuoVista PDF Viewer and Shahriyar Tools (tools.shahriyarsojibhasan.top), I stuck to one simple rule: if modern browser APIs like Canvas, PDF.js, IndexedDB, and localStorage can handle the work directly on the device, the data never leaves the browser.",
+      "Keeping everything client-side gives two practical advantages alongside privacy: there are no server queues during traffic spikes, and tools feel immediate even on slower mobile connections in Bangladesh."
+    ]
+  },
+  {
+    "id": "how-i-use-ai-as-an-independent-builder",
+    "slug": "how-i-use-ai-as-an-independent-builder",
+    "title": "Using AI Tools Without Losing Control of the Codebase",
+    "date": "2026-12-03",
+    "category": "AI & Workflow",
+    "readingTime": "3 min read",
+    "summary": "How I use AI workflows alongside hands-on engineering to build faster across React, Python, Kotlin, and hardware projects.",
+    "content": [
+      "Working solo across React frontends, Python backends, Kotlin Android apps, and ESP8266 firmware means switching contexts often. AI coding tools have sped up how quickly I get from a rough sketch to a working build.",
+      "What separates clean software from fragile generated code is verification: keeping content structured in JSON, reading diffs line by line, testing mobile viewports, and checking real edge cases on actual hardware.",
+      "Used carefully, AI frees up time for architecture, product polish, and shipping tools people actually return to."
+    ]
+  }
+]

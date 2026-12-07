@@ -1,23 +1,27 @@
-# Shahriyar Sojib Hasan — Developer Identity & Knowledge Manifest
+# Shahriyar Sojib Hasan
 
-> Official developer portfolio, multilingual knowledge graph manifest, and systems engineering directory for Shahriyar Sojib Hasan (Author, Full-Stack Developer & Systems Engineer from Bogura, Bangladesh).
+> Personal website of Shahriyar Sojib Hasan (শাহরিয়ার সজিব হাসান) — developer, writer, entrepreneur, independent music artist, YouTube creator, and founder of Shahriyar Labs based in Bogura, Bangladesh.
 
-## Core Pages
-- [Home](https://shahriyarsojibhasan.top/): Official personal portfolio, interactive 3D particle hero, and developer profile of Shahriyar Sojib Hasan.
-- [About](https://shahriyarsojibhasan.top/about/): Background, technical philosophy, biography, hardware diagnostics, and life in tech.
-- [Skills](https://shahriyarsojibhasan.top/skills/): Technical competencies across TypeScript, React, Node.js, Kotlin, Flutter, Linux, and IoT microcontrollers.
-- [Projects](https://shahriyarsojibhasan.top/projects/): Directory of production repositories, ResultSniper-BD, WiFi-Charger-Controller, DuoVista, and open-source utilities.
-- [Journey](https://shahriyarsojibhasan.top/journey/): Career milestones, technical growth, and chronological development log since 2020.
-- [Ebooks](https://shahriyarsojibhasan.top/ebooks/): 12 published books and literary works available on Google Play Books across Cyberpunk, Sci-Fi, and Poetry.
-- [Contact](https://shahriyarsojibhasan.top/contact/): Secure contact form, verified email (hello@shahriyarsojibhasan.top), direct phone (+8809638779123), and WhatsApp.
+## Pages
 
-## Verified Production Repositories & Systems
-- [ResultSniper-BD](https://github.com/shahriyarsojibhasan/resultsniper-bd): Bangladesh Education Board analytics, automated marksheet parsing, and stateless HMAC-SHA256 QR verification.
-- [WiFi-Charger-Controller](https://github.com/shahriyarsojibhasan/wifi-charger-controller): Smart 12V lead-acid/lithium charger controller combining NodeMCU ESP8266 firmware, EEPROM persistence, Firebase RTDB, and a cross-platform Flutter dashboard APK.
-- [DuoVista-PDF-Viewer](https://github.com/shahriyarsojibhasan/duovista-pdf-viewer): Dual-pane split PDF study workstation and IELTS exam companion packaged as a Chrome MV3 extension and PWA.
-- [FRB-Release-APK](https://github.com/shahriyarsojibhasan/frb-release-apk): Official signed Android application releases for the FRB Infinity course platform.
-- [Shahriyar-Live-TV](https://github.com/shahriyarsojibhasan/shahriyar-live-tv): Open-source Bangladeshi IPTV aggregator and Cloudflare Workers edge player.
-- [Shahriyar-Tools](https://github.com/shahriyarsojibhasan/shahriyar-tools): Web-based client-side utility studio featuring ReUnion Poster Studio and Baki Passbook Studio.
+- [Home](https://shahriyarsojibhasan.top/): Overview of software engineering, Shahriyar Labs ventures, published books, and media.
+- [About](https://shahriyarsojibhasan.top/about/): Biography, timeline since 2020, daily setup, and press bio.
+- [Skills](https://shahriyarsojibhasan.top/skills/): Web, Android, AI, edge cloud, Linux, security research, and IoT skills linked to shipped projects.
+- [Projects](https://shahriyarsojibhasan.top/projects/): Shahriyar Labs spotlight, Relicx, Shahriyar Tools, and public GitHub repositories.
+- [Books](https://shahriyarsojibhasan.top/books/): Amazon Author Central profile, published books, and short technical writing.
+- [Media](https://shahriyarsojibhasan.top/media/): Independent music status (pre-distribution) and YouTube channel (@shahriyarsojibhasan).
+- [Contact](https://shahriyarsojibhasan.top/contact/): Contact form, direct email (hello@shahriyarsojibhasan.top), and verified profile links.
+- [Privacy Policy](https://shahriyarsojibhasan.top/privacy-policy/): Static hosting, contact message handling, and zero third-party ad tracking.
+
+## External Profiles & Ventures
+
+- [Shahriyar Labs](https://shahriyarlabs.web.app/): Independent software and game studio founded by Shahriyar Sojib Hasan (Play Publisher ID: 7840624078872368280).
+- [Relicx](https://shahriyarsojibhasan.top/projects/relicx/): Choice-driven fantasy RPG and English vocabulary Android game by Shahriyar Labs.
+- [Shahriyar Tools](https://tools.shahriyarsojibhasan.top/): 15+ free client-side browser utilities with zero uploads.
+- [Amazon Author Page](https://www.amazon.com/author/shahriyarsojibhasan): Verified Amazon Author Central profile (Author ID: B0HSFML2PB).
+- [YouTube](https://www.youtube.com/@shahriyarsojibhasan): Official channel (@shahriyarsojibhasan) featuring acoustic sessions and videos.
+- [GitHub](https://github.com/shahriyarsojibhasan): Open-source repositories including ResultSniper-BD, DuoVista PDF Viewer, WiFi Charger Controller, and Shahriyar Live TV.
 
 ## Optional
-- [Full LLM Knowledge Manifest](https://shahriyarsojibhasan.top/llms-full.txt): Complete detailed entity disambiguation (English, Bengali, Italian, German), hardware repairs, and exhaustive knowledge graph.
+
+- [Full Entity Reference](https://shahriyarsojibhasan.top/llms-full.txt): Extended bilingual disambiguation and structured facts.

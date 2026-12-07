@@ -11,7 +11,7 @@
   <script>
     (function () {
       var path = window.location.pathname;
-      var knownRoutes = ['/about', '/skills', '/projects', '/journey', '/ebooks', '/contact', '/social'];
+      var knownRoutes = ['/about', '/skills', '/projects', '/books', '/media', '/contact', '/privacy-policy', '/ebooks', '/writing', '/music', '/youtube', '/shahriyar-labs', '/journey', '/press', '/social'];
       var isKnown = knownRoutes.some(function(r) {
         return path === r || path.startsWith(r + '/');
       });
@@ -795,7 +795,6 @@
         text-align: center;
         gap: 6px;
       }
-    }
       .nav-links-desktop {
         display: none;
       }
@@ -848,19 +847,15 @@
           </span>
           <span class="brand-kicker-stylish">
             <span class="kicker-pulse-dot"></span>
-            <span>SOFTWARE DEVELOPER</span>
+            <span>DEVELOPER &middot; FOUNDER</span>
           </span>
         </div>
       </a>
 
       <div class="nav-right-group">
-        <div class="hud-status-chip">
-          <span class="kicker-pulse-dot"></span>
-          <span>404 · PAGE NOT FOUND</span>
-        </div>
         <a href="/" class="nav-quick-link">
-          <span>Return Home</span>
-          <span>→</span>
+          <span>Home</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
         </a>
       </div>
     </nav>
@@ -876,24 +871,18 @@
         alt="Shahriyar Sojib Hasan — Avatar"
         class="holo-avatar-img"
       />
-      <div class="holo-glitch-badge">Page Not Found</div>
     </div>
 
-    <div class="error-kicker">404 Error · Page Not Found</div>
     <h1 class="numeral-title">404</h1>
-    <h2 class="error-heading">Page Not Found</h2>
+    <h2 class="error-heading">Page not found</h2>
     <p class="error-desc">
-      The link you followed may be broken or the page may have been moved. Return to the homepage or explore my open-source projects below.
+      The link you opened does not exist or may have moved. Head back home or browse projects below.
     </p>
 
     <!-- Diagnostics Card -->
     <div class="telemetry-box">
       <div class="telemetry-row">
-        <span class="telemetry-k">Status</span>
-        <span class="telemetry-v">404 · Page Not Found</span>
-      </div>
-      <div class="telemetry-row">
-        <span class="telemetry-k">Requested Path</span>
+        <span class="telemetry-k">Path</span>
         <span class="telemetry-v" id="badUri">/unknown-route</span>
       </div>
       <div class="telemetry-row">
@@ -964,16 +953,16 @@
               </span>
               <span class="brand-kicker-stylish">
                 <span class="kicker-pulse-dot"></span>
-                <span>SOFTWARE DEVELOPER</span>
+                <span>SHAHRIYAR LABS</span>
               </span>
             </div>
           </a>
           <p class="footer-tagline">
-            Software developer building web apps, Android projects, and hands-on tech solutions.
+            Developer, Writer, Entrepreneur, Music Artist and Founder &mdash; based in Bogura, Bangladesh.
           </p>
           <div class="footer-status-chip">
             <span class="live-dot"></span>
-            <span>Based in Bogura, Bangladesh · Open to remote projects</span>
+            <span>shahriyarsojibhasan.top</span>
           </div>
         </div>
 
@@ -981,17 +970,16 @@
         <div class="footer-nav-cell">
           <div class="footer-cell-header">
             <span class="footer-micro-kicker">PAGES</span>
-            <span class="footer-header-meta">Quick Links</span>
           </div>
           <div class="footer-nav-links">
             <a href="/" class="footer-nav-left">Overview</a>
             <a href="/about" class="footer-nav-right">About</a>
             <a href="/skills" class="footer-nav-left">Skills</a>
             <a href="/projects" class="footer-nav-right">Projects</a>
-            <a href="/journey" class="footer-nav-left">Journey</a>
-            <a href="/ebooks" class="footer-nav-right">Ebooks</a>
+            <a href="/books" class="footer-nav-left">Books</a>
+            <a href="/media" class="footer-nav-right">Media</a>
             <a href="/contact" class="footer-nav-left">Contact</a>
-            <a href="/social" class="footer-nav-right">Social</a>
+            <a href="/privacy-policy" class="footer-nav-right">Privacy Policy</a>
           </div>
         </div>
 
@@ -999,7 +987,6 @@
         <div class="footer-action-cell">
           <div class="footer-cell-header">
             <span class="footer-micro-kicker">CONNECT</span>
-            <span class="footer-header-meta">Direct Contact</span>
           </div>
           <div class="footer-social-row">
             <a href="https://github.com/shahriyarsojibhasan" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
@@ -1029,7 +1016,7 @@
                 </span>
                 <span class="contact-val">hello@shahriyarsojibhasan.top</span>
               </span>
-              <span class="contact-badge">Email ↗</span>
+              <span class="contact-badge" style="display:inline-flex;align-items:center;gap:3px;"><span>Email</span><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5H9z"/></svg></span>
             </a>
             <a href="tel:+8809638779123" class="footer-phone-link" title="Direct Phone Line: +8809638779123">
               <span class="contact-left-group">
@@ -1038,7 +1025,7 @@
                 </span>
                 <span class="contact-val">+8809638779123</span>
               </span>
-              <span class="contact-badge">Phone ↗</span>
+              <span class="contact-badge" style="display:inline-flex;align-items:center;gap:3px;"><span>Call</span><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5H9z"/></svg></span>
             </a>
           </div>
         </div>
@@ -1050,7 +1037,7 @@
           &copy; 2020 &ndash; <span id="year">2026</span> <strong>Shahriyar Sojib Hasan</strong>. All rights reserved.
         </div>
         <div class="footer-sub-note">
-          Built with React &amp; TypeScript · Crafted with care
+          <a href="/privacy-policy" style="color:inherit;text-decoration:none;">Privacy Policy</a> &middot; <a href="/sitemap.xml" style="color:inherit;text-decoration:none;">Sitemap</a> &middot; <a href="/llms.txt" style="color:inherit;text-decoration:none;">llms.txt</a>
         </div>
       </div>
     </div>

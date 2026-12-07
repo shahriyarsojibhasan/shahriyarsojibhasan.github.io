@@ -1,0 +1,123 @@
+[
+  {
+    "id": "github",
+    "platform": "GitHub",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://github.com/shahriyarsojibhasan",
+    "icon": "github",
+    "category": "code",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "youtube",
+    "platform": "YouTube",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://www.youtube.com/@shahriyarsojibhasan",
+    "icon": "youtube",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "amazon-author",
+    "platform": "Amazon Author",
+    "handle": "Shahriyar Sojib Hasan",
+    "url": "https://www.amazon.com/author/shahriyarsojibhasan",
+    "icon": "book",
+    "category": "publishing",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "x",
+    "platform": "X (Twitter)",
+    "handle": "@shahriyarsojib_",
+    "url": "https://x.com/shahriyarsojib_",
+    "icon": "twitter",
+    "category": "social",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "instagram",
+    "platform": "Instagram",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://www.instagram.com/shahriyarsojibhasan/",
+    "icon": "instagram",
+    "category": "social",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "facebook",
+    "platform": "Facebook",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://www.facebook.com/shahriyarsojibhasan",
+    "icon": "facebook",
+    "category": "social",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "linkedin",
+    "platform": "LinkedIn",
+    "handle": "/in/shahriyarsojibhasan",
+    "url": "https://www.linkedin.com/in/shahriyarsojibhasan",
+    "icon": "linkedin",
+    "category": "professional",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "tiktok",
+    "platform": "TikTok",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://www.tiktok.com/@shahriyarsojibhasan",
+    "icon": "video",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "telegram",
+    "platform": "Telegram",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://t.me/shahriyarsojibhasan",
+    "icon": "telegram",
+    "category": "community",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "shahriyar-labs",
+    "platform": "Shahriyar Labs",
+    "handle": "Founder · Organization",
+    "url": "https://shahriyarlabs.web.app/",
+    "icon": "globe",
+    "category": "organization",
+    "verified": true,
+    "includeInSameAs": false,
+    "active": true
+  },
+  {
+    "id": "buymeacoffee",
+    "platform": "Buy Me a Coffee",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://buymeacoffee.com/shahriyarsojibhasan",
+    "icon": "coffee",
+    "category": "support",
+    "verified": true,
+    "includeInSameAs": false,
+    "active": true
+  }
+]

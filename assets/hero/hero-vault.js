@@ -253,19 +253,9 @@
   const inlineSpinnerEl = document.getElementById('hero-inline-spinner');
   let isDockExpanded = false;
   const lockBtnEl = document.getElementById('hero-lock-btn');
-  const portfolioBtnEl = document.getElementById('hero-portfolio-btn');
-  if (portfolioBtnEl) {
-    portfolioBtnEl.addEventListener('click', (e) => {
-      e.preventDefault();
-      const el = document.getElementById('portfolio-nav') || document.getElementById('overview');
-      if (el) {
-        const targetY = el.getBoundingClientRect().top + window.pageYOffset - 70;
-        window.scrollTo({ top: targetY, behavior: 'smooth' });
-      } else {
-        window.scrollTo({ top: window.innerHeight, behavior: 'smooth' });
-      }
-    });
-  }
+
+  // Scroll action for #hero-portfolio-btn is managed cleanly by React in PointcloudHero.tsx
+  // to prevent duplicate scroll handlers on route remounts.
 
   // Obsolete modal elements removed in favor of sleek In-Button Smart Morphing Pill Dock
 
@@ -355,6 +345,7 @@
   }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setClearColor(0x070608, 1);
+  renderer.gl.clear(renderer.gl.COLOR_BUFFER_BIT);
 
   const scene = new Scene();
   let stageW = stageEl.clientWidth || window.innerWidth;
@@ -1197,20 +1188,16 @@
     });
   }
 
-  window.addEventListener('click', (e) => {
+  const onWindowClick = (e) => {
     if (inlineInputWrapEl && !inlineInputWrapEl.classList.contains('hidden')) {
-      if (!keyDockEl.contains(e.target)) closeInlineDock();
+      if (keyDockEl && !keyDockEl.contains(e.target)) closeInlineDock();
     }
-  });
-  lockBtnEl.addEventListener('click', () => lockAndWipeGPU(true));
+  };
+  window.addEventListener('click', onWindowClick);
+  if (lockBtnEl) lockBtnEl.addEventListener('click', () => lockAndWipeGPU(true));
 
-  const idCardTrigger = document.getElementById('identityVaultTrigger');
-  if (idCardTrigger) {
-    idCardTrigger.addEventListener('click', () => {
-      stageEl.scrollIntoView({ behavior: 'smooth' });
-      if (appPhase === 'INTERACTIVE') setTimeout(() => revealBtnEl.click(), 450);
-    });
-  }
+  // Identity card trigger is handled cleanly by React via window.__HERO_VAULT_TRIGGER_REVEAL__
+  // (avoids double-firing revealBtnEl.click() on avatar click).
 
   stageEl.addEventListener('pointermove', (e) => {
     if (appPhase === 'SEMI_REVEALED' || appPhase === 'REVEALING' || appPhase === 'EASE_FORWARD' || appPhase === 'FULL_REVEALED') return;
@@ -1240,9 +1227,16 @@
   }
   window.addEventListener('resize', onResize);
   onResize();
+  let ro = null;
+  if ('ResizeObserver' in window) {
+    ro = new ResizeObserver(() => {
+      if (isRunning) onResize();
+    });
+    ro.observe(stageEl);
+  }
   window.__HERO_VAULT_RESIZE__ = onResize;
   window.__HERO_VAULT_TRIGGER_REVEAL__ = () => {
-    if (revealBtnEl) revealBtnEl.click();
+    if (revealBtnEl && appPhase === 'INTERACTIVE') revealBtnEl.click();
   };
 
   let io = null;
@@ -1255,12 +1249,13 @@
 
   const MAX_YAW_RAD = 30.0 * Math.PI / 180.0;
   let isRunning = true;
+  let hasRenderedFirstFrame = false;
   let animFrameId = null;
   function animate(now) {
     if (!isRunning) return;
     animFrameId = requestAnimationFrame(animate);
     if (appPhase === 'LOADING') return;
-    if (!isHeroVisible && appPhase !== 'FLY_IN') return;
+    if (!isHeroVisible && appPhase !== 'FLY_IN' && appPhase !== 'SWEEP_INTRO') return;
 
     const tSec = now * 0.001;
     sharedUniforms.uTime.value = tSec;
@@ -1341,10 +1336,13 @@
     }
 
     renderer.render(scene, camera);
+    if (!hasRenderedFirstFrame) {
+      hasRenderedFirstFrame = true;
+      stageEl.dataset.webglReady = 'true';
+    }
   }
   let preloaderWatchdog = setTimeout(() => {
     if (preloaderEl && !preloaderEl.classList.contains('hidden')) {
-      console.warn('[hero-vault] Preloader watchdog triggered; forcing preloader hide.');
       setPreloaderProgress(100);
       preloaderEl.classList.add('hidden');
       if (actionWrapEl) actionWrapEl.classList.add('ready');
@@ -1359,14 +1357,28 @@
       animFrameId = null;
     }
     window.removeEventListener('resize', onResize);
+    window.removeEventListener('click', onWindowClick);
     if (io) {
       try { io.disconnect(); } catch (e) {}
       io = null;
+    }
+    if (ro) {
+      try { ro.disconnect(); } catch (e) {}
+      ro = null;
     }
     if (preloaderWatchdog) {
       clearTimeout(preloaderWatchdog);
       preloaderWatchdog = null;
     }
+    if (lockTimerInterval) {
+      clearInterval(lockTimerInterval);
+      lockTimerInterval = null;
+    }
+    if (rateLimitLockTimer) {
+      clearInterval(rateLimitLockTimer);
+      rateLimitLockTimer = null;
+    }
+    delete stageEl.dataset.webglReady;
     window.__HERO_VAULT_ACTIVE__ = false;
     window.__HERO_CURRENT_CANVAS__ = null;
   };
@@ -1376,8 +1388,14 @@
   async function loadPublicAssets() {
     if (window.__HERO_CACHED_DOTS__ && window.__HERO_CACHED_SEMI__) {
       setPreloaderProgress(100);
+      sharedUniforms.uFlyIn.value = 0.0;
+      sharedUniforms.uIntroSweepY.value = 1.2;
+      sharedUniforms.uRevealBandY.value = 0.72;
+      sharedUniforms.uUnlocked.value = 0.0;
       renderer.uploadTextureImmediate(semiTex, window.__HERO_CACHED_SEMI__, false);
       buildDotsSystem(window.__HERO_CACHED_DOTS__);
+      onResize();
+      requestAnimationFrame(() => { if (isRunning) onResize(); });
       if (preloaderWatchdog) {
         clearTimeout(preloaderWatchdog);
         preloaderWatchdog = null;

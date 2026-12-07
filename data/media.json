@@ -1,0 +1,48 @@
+{
+  "music": {
+    "artistName": "Shahriyar Sojib Hasan",
+    "statusLabel": "Independent · Pre-Distribution",
+    "isDistributed": false,
+    "bio": "Outside software, I record stripped-back acoustic covers and work on original melodies at home. My music is still in the independent preparation phase — nothing has been sent to streaming distributors yet.",
+    "distributionNote": "No tracks are on commercial streaming services yet. Verified Spotify, Apple Music, and YouTube Music links will be added here only once official releases are live.",
+    "upcomingReleases": [],
+    "futurePlatforms": [
+      { "id": "spotify", "name": "Spotify", "url": "", "status": "Planned for first release" },
+      { "id": "apple-music", "name": "Apple Music", "url": "", "status": "Planned for first release" },
+      { "id": "youtube-music", "name": "YouTube Music", "url": "", "status": "Planned for first release" }
+    ]
+  },
+  "youtube": {
+    "channelName": "Shahriyar Sojib Hasan",
+    "handle": "@shahriyarsojibhasan",
+    "channelId": "UCUJ720FHLbYMbqOE7rmbY6A",
+    "channelUrl": "https://www.youtube.com/@shahriyarsojibhasan",
+    "intro": "Acoustic sessions, vocal covers, and project videos shared on @shahriyarsojibhasan.",
+    "categories": ["All", "Music & Covers", "Tech & Dev", "Creative"],
+    "videos": [
+      {
+        "id": "HPbzyGW6DzU",
+        "title": "Mon Befana | মন বেফানা | Cover Song | Shahriyar Sojib Hasan",
+        "category": "Music & Covers",
+        "publishedAt": "2026-12-02",
+        "description": "Acoustic cover and vocal arrangement of Mon Befana."
+      },
+      {
+        "id": "4Ks7CjaYBo8",
+        "title": "Mon Boleche Amar (Unplugged Acoustic Cover) | Shahriyar Sojib Hasan",
+        "category": "Music & Covers",
+        "publishedAt": "2026-11-22",
+        "description": "Unplugged acoustic cover of Mon Boleche Amar recorded independently."
+      }
+    ],
+    "playlists": [
+      {
+        "id": "acoustic-sessions",
+        "title": "Unplugged & Acoustic Sessions",
+        "category": "Music & Covers",
+        "description": "Stripped-back vocal covers and home-studio recordings.",
+        "url": "https://www.youtube.com/@shahriyarsojibhasan/videos"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "authorName": "Shahriyar Sojib Hasan",
+  "amazonAuthorUrl": "https://www.amazon.com/author/shahriyarsojibhasan",
+  "amazonStoreUrl": "https://www.amazon.com/stores/Shahriyar-Sojib-Hasan/author/B0HSFML2PB",
+  "authorId": "B0HSFML2PB",
+  "authorCentralStatus": "Amazon Author Central profile is active; bio and profile photo updates are in progress.",
+  "authorIntro": "Writing sits right beside software in my routine — from quiet late-night poetry published on Amazon to practical notes on building tools.",
+  "books": [
+    {
+      "id": "intezaar-ka-aasman",
+      "title": "इंतज़ार का आसमान (प्यार की कविताएँ)",
+      "transliteration": "Intezaar Ka Aasman (Pyaar Ki Kavitayein)",
+      "author": "Shahriyar Sojib Hasan",
+      "subtitle": "Contemporary Poetry on Longing, Waiting & Unspoken Feelings",
+      "description": "A collection of contemporary love poems about unspoken feelings, longing, distance, and quiet late-night thoughts.",
+      "genre": "Contemporary Poetry",
+      "language": "Hindi",
+      "inLanguage": "hi",
+      "format": "Kindle Edition",
+      "platform": "Amazon",
+      "asin": "B0HCZ18S1J",
+      "isbn": "",
+      "publishedDate": "2026-08-05",
+      "pageCount": 20,
+      "amazonUrl": "https://www.amazon.com/dp/B0HCZ18S1J",
+      "coverImage": "https://m.media-amazon.com/images/I/71-Ug0Da+eL._SL1500_.jpg",
+      "verified": true
+    }
+  ]
+}

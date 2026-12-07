@@ -1,13 +1,15 @@
-# Robots.txt for https://shahriyarsojibhasan.github.io/
+# Robots.txt for https://shahriyarsojibhasan.top/
 # Optimized for Web Search Engines, Image Indexers, and AI/LLM Answer Engines
 
 User-agent: *
 Allow: /
 Allow: /assets/
+Allow: /data/
 Allow: /favicon*
 Allow: /apple-touch-icon.png
 Allow: /android-chrome*
 Allow: /llms.txt
+Allow: /llms-full.txt
 
 # OpenAI & ChatGPT Search Crawler
 User-agent: GPTBot

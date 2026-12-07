@@ -1,0 +1,39 @@
+{
+  "shortBio": "Shahriyar Sojib Hasan is a Bangladeshi developer, writer, entrepreneur, independent music artist, and founder of Shahriyar Labs.",
+  "longBio": "Based in Bogura, Bangladesh, Shahriyar Sojib Hasan builds full-stack web applications, Android apps, and practical AI-assisted tools. Writing code since 2020, he founded Shahriyar Labs — an independent game and software studio behind Relicx (The Last Relic) — and maintains open-source utilities including Shahriyar Tools, ResultSniper-BD, and DuoVista PDF Viewer. He is an author published on Amazon and shares acoustic music on YouTube.",
+  "facts": [
+    {
+      "label": "Name",
+      "value": "Shahriyar Sojib Hasan",
+      "subValue": "শাহরিয়ার সজিব হাসান"
+    },
+    {
+      "label": "Focus",
+      "value": "Developer, Writer, Entrepreneur, Music Artist & Founder"
+    },
+    {
+      "label": "Venture",
+      "value": "Founder, Shahriyar Labs",
+      "subValue": "shahriyarlabs.web.app",
+      "url": "https://shahriyarlabs.web.app/"
+    },
+    {
+      "label": "Location",
+      "value": "Bogura, Bangladesh",
+      "subValue": "Bangladesh Standard Time (UTC+6)"
+    },
+    {
+      "label": "Publishing",
+      "value": "Amazon Author Profile",
+      "subValue": "amazon.com/author/shahriyarsojibhasan",
+      "url": "https://www.amazon.com/author/shahriyarsojibhasan"
+    },
+    {
+      "label": "Direct Email",
+      "value": "hello@shahriyarsojibhasan.top",
+      "subValue": "shahriyarsojibhasan.top",
+      "url": "mailto:hello@shahriyarsojibhasan.top"
+    }
+  ],
+  "coverage": []
+}
