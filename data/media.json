@@ -44,5 +44,55 @@
         "url": "https://www.youtube.com/@shahriyarsojibhasan/videos"
       }
     ]
-  }
+  },
+  "photos": [
+    {
+      "id": "photo-1",
+      "title": "Shahriyar Sojib Hasan — Outdoor Portrait",
+      "alt": "Shahriyar Sojib Hasan — Candid outdoor portrait in Bogura, Bangladesh",
+      "caption": "Candid outdoor portrait in Bogura, Bangladesh.",
+      "src": "/assets/gallery/shahriyar-sojib-hasan-1.jpg",
+      "webpSrc": "/assets/gallery/shahriyar-sojib-hasan-1.webp",
+      "width": 1012,
+      "height": 1024,
+      "location": "Bogura, Bangladesh",
+      "year": "2026"
+    },
+    {
+      "id": "photo-4",
+      "title": "Shahriyar Sojib Hasan — Quiet Outdoor Frame",
+      "alt": "Shahriyar Sojib Hasan — Outdoor portrait beside a brick wall and greenery in Bangladesh",
+      "caption": "Outdoor portrait beside a brick wall and greenery.",
+      "src": "/assets/gallery/shahriyar-sojib-hasan-4.jpg",
+      "webpSrc": "/assets/gallery/shahriyar-sojib-hasan-4.webp",
+      "width": 933,
+      "height": 1400,
+      "location": "Bogura, Bangladesh",
+      "year": "2026"
+    },
+    {
+      "id": "photo-2",
+      "title": "Shahriyar Sojib Hasan — Mirror Silhouette",
+      "alt": "Shahriyar Sojib Hasan — Stylized monochrome mirror reflection portrait",
+      "caption": "Stylized soft-focus mirror portrait.",
+      "src": "/assets/gallery/shahriyar-sojib-hasan-2.jpg",
+      "webpSrc": "/assets/gallery/shahriyar-sojib-hasan-2.webp",
+      "width": 960,
+      "height": 960,
+      "location": "Bogura, Bangladesh",
+      "year": "2026"
+    },
+    {
+      "id": "photo-3",
+      "title": "Shahriyar Sojib Hasan — Casual Snapshot",
+      "alt": "Shahriyar Sojib Hasan — Casual stylized outdoor snapshot with backpack",
+      "caption": "Casual stylized outdoor snapshot.",
+      "src": "/assets/gallery/shahriyar-sojib-hasan-3.jpg",
+      "webpSrc": "/assets/gallery/shahriyar-sojib-hasan-3.webp",
+      "width": 957,
+      "height": 960,
+      "location": "Bogura, Bangladesh",
+      "year": "2026"
+    }
+  ]
 }
