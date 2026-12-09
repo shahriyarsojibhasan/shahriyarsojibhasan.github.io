@@ -119,5 +119,49 @@
     "verified": true,
     "includeInSameAs": false,
     "active": true
+  },
+  {
+    "id": "wikidata",
+    "platform": "Wikidata",
+    "handle": "Q142407400",
+    "url": "https://www.wikidata.org/wiki/Q142407400",
+    "icon": "globe",
+    "category": "reference",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "imdb",
+    "platform": "IMDb",
+    "handle": "nm19200345",
+    "url": "https://www.imdb.com/name/nm19200345/",
+    "icon": "star",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "medium",
+    "platform": "Medium",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://medium.com/@shahriyarsojibhasan",
+    "icon": "book",
+    "category": "publishing",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "music-fandom",
+    "platform": "Music Fandom",
+    "handle": "Shahriyar_Sojib_Hasan",
+    "url": "https://music.fandom.com/wiki/Shahriyar_Sojib_Hasan",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
   }
 ]

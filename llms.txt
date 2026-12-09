@@ -21,6 +21,10 @@
 - [Amazon Author Page](https://www.amazon.com/author/shahriyarsojibhasan): Verified Amazon Author Central profile (Author ID: B0HSFML2PB).
 - [YouTube](https://www.youtube.com/@shahriyarsojibhasan): Official channel (@shahriyarsojibhasan) featuring acoustic sessions and videos.
 - [GitHub](https://github.com/shahriyarsojibhasan): Open-source repositories including ResultSniper-BD, DuoVista PDF Viewer, WiFi Charger Controller, and Shahriyar Live TV.
+- [Wikidata](https://www.wikidata.org/wiki/Q142407400): Structured knowledge graph entity (`Q142407400`).
+- [IMDb](https://www.imdb.com/name/nm19200345/): Official IMDb person/creator profile (`nm19200345`).
+- [Medium](https://medium.com/@shahriyarsojibhasan): Engineering and independent building articles (`@shahriyarsojibhasan`).
+- [Music Fandom](https://music.fandom.com/wiki/Shahriyar_Sojib_Hasan): Artist biography and discography reference page.
 
 ## Optional
 
