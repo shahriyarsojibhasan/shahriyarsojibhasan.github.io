@@ -47,6 +47,18 @@
   },
   "photos": [
     {
+      "id": "photo-5",
+      "title": "Shahriyar Sojib Hasan — Sunlit Window Portrait",
+      "alt": "Shahriyar Sojib Hasan — Natural sunlit side-profile portrait by a window in Bogura, Bangladesh",
+      "caption": "Natural sunlit portrait by a window in Bogura, Bangladesh.",
+      "src": "/assets/gallery/shahriyar-sojib-hasan-5.jpg",
+      "webpSrc": "/assets/gallery/shahriyar-sojib-hasan-5.webp",
+      "width": 558,
+      "height": 1024,
+      "location": "Bogura, Bangladesh",
+      "year": "2026"
+    },
+    {
       "id": "photo-1",
       "title": "Shahriyar Sojib Hasan — Outdoor Portrait",
       "alt": "Shahriyar Sojib Hasan — Candid outdoor portrait in Bogura, Bangladesh",
