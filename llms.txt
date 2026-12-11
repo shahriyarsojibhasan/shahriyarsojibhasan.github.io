@@ -15,12 +15,13 @@
 
 ## External Profiles & Ventures
 
-- [Shahriyar Labs](https://shahriyarlabs.web.app/): Independent software and game studio founded by Shahriyar Sojib Hasan (Play Publisher ID: 7840624078872368280).
+- [Shahriyar Labs](https://shahriyarlabs.web.app/): Independent software and game studio founded by Shahriyar Sojib Hasan (Google Play store release upcoming).
 - [Relicx](https://shahriyarsojibhasan.top/projects/relicx/): Choice-driven fantasy RPG and English vocabulary Android game by Shahriyar Labs.
 - [Shahriyar Tools](https://tools.shahriyarsojibhasan.top/): 15+ free client-side browser utilities with zero uploads.
 - [Amazon Author Page](https://www.amazon.com/author/shahriyarsojibhasan): Verified Amazon Author Central profile (Author ID: B0HSFML2PB).
 - [YouTube](https://www.youtube.com/@shahriyarsojibhasan): Official channel (@shahriyarsojibhasan) featuring acoustic sessions and videos.
 - [GitHub](https://github.com/shahriyarsojibhasan): Open-source repositories including ResultSniper-BD, DuoVista PDF Viewer, WiFi Charger Controller, and Shahriyar Live TV.
+- [Google Knowledge Graph](https://www.google.com/search?kgmid=/g/11_22mhvtv): Claimed official entity (`kgmid: /g/11_22mhvtv`).
 - [Wikidata](https://www.wikidata.org/wiki/Q142407400): Structured knowledge graph entity (`Q142407400`).
 - [IMDb](https://www.imdb.com/name/nm19200345/): Official IMDb person/creator profile (`nm19200345`).
 - [Medium](https://medium.com/@shahriyarsojibhasan): Engineering and independent building articles (`@shahriyarsojibhasan`).
