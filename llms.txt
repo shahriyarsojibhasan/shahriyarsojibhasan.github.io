@@ -9,7 +9,7 @@
 - [Skills](https://shahriyarsojibhasan.top/skills/): Web, Android, AI, edge cloud, Linux, security research, and IoT skills linked to shipped projects.
 - [Projects](https://shahriyarsojibhasan.top/projects/): Shahriyar Labs spotlight, Relicx, Shahriyar Tools, and public GitHub repositories.
 - [Books](https://shahriyarsojibhasan.top/books/): Amazon Author Central profile, published books, and short technical writing.
-- [Media](https://shahriyarsojibhasan.top/media/): Independent music status (pre-distribution) and YouTube channel (@shahriyarsojibhasan).
+- [Media](https://shahriyarsojibhasan.top/media/): Official streaming artist profiles (Spotify, Apple Music, YouTube Music) and YouTube channel (@shahriyarsojibhasan).
 - [Contact](https://shahriyarsojibhasan.top/contact/): Contact form, direct email (hello@shahriyarsojibhasan.top), and verified profile links.
 - [Privacy Policy](https://shahriyarsojibhasan.top/privacy-policy/): Static hosting, contact message handling, and zero third-party ad tracking.
 
@@ -20,6 +20,9 @@
 - [Shahriyar Tools](https://tools.shahriyarsojibhasan.top/): 15+ free client-side browser utilities with zero uploads.
 - [Amazon Author Page](https://www.amazon.com/author/shahriyarsojibhasan): Verified Amazon Author Central profile (Author ID: B0HSFML2PB).
 - [YouTube](https://www.youtube.com/@shahriyarsojibhasan): Official channel (@shahriyarsojibhasan) featuring acoustic sessions and videos.
+- [Spotify](https://open.spotify.com/artist/0FuMOwHPcc7latxEEoOaPs): Official Spotify Artist profile (`0FuMOwHPcc7latxEEoOaPs`).
+- [Apple Music](https://music.apple.com/us/artist/shahriyar-sojib-hasan/6842632577): Official Apple Music Artist profile (`6842632577`).
+- [YouTube Music](https://music.youtube.com/@shahriyarsojibhasan): Official YouTube Music artist channel.
 - [GitHub](https://github.com/shahriyarsojibhasan): Open-source repositories including ResultSniper-BD, DuoVista PDF Viewer, WiFi Charger Controller, and Shahriyar Live TV.
 - [Google Knowledge Graph](https://www.google.com/search?kgmid=/g/11_22mhvtv): Claimed official entity (`kgmid: /g/11_22mhvtv`).
 - [Wikidata](https://www.wikidata.org/wiki/Q142407400): Structured knowledge graph entity (`Q142407400`).

@@ -163,5 +163,38 @@
     "verified": true,
     "includeInSameAs": true,
     "active": true
+  },
+  {
+    "id": "spotify",
+    "platform": "Spotify",
+    "handle": "Shahriyar Sojib Hasan",
+    "url": "https://open.spotify.com/artist/0FuMOwHPcc7latxEEoOaPs",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "apple-music",
+    "platform": "Apple Music",
+    "handle": "Shahriyar Sojib Hasan",
+    "url": "https://music.apple.com/us/artist/shahriyar-sojib-hasan/6842632577",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "youtube-music",
+    "platform": "YouTube Music",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://music.youtube.com/@shahriyarsojibhasan",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
   }
 ]
