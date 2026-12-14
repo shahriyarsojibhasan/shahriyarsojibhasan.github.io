@@ -207,5 +207,16 @@
     "verified": true,
     "includeInSameAs": true,
     "active": true
+  },
+  {
+    "id": "amazon-music",
+    "platform": "Amazon Music",
+    "handle": "Shahriyar Sojib Hasan",
+    "url": "https://music.amazon.com/artists/B0HTM33ZC5",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
   }
 ]
