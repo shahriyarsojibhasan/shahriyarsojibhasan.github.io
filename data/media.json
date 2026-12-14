@@ -12,7 +12,7 @@
         "type": "Single",
         "status": "Released",
         "plannedDate": "2026-12-13",
-        "description": "Original 78 BPM ambient and acoustic instrumental composed in D Minor (ISRC: NL9KR2184292). Streaming on Spotify, Deezer, and global platforms."
+        "description": "Original 78 BPM ambient instrumental in D Minor (ISRC: NL9KR2184292)."
       },
       {
         "id": "mon-befana",
@@ -20,7 +20,7 @@
         "type": "Single",
         "status": "Released",
         "plannedDate": "2026-12-12",
-        "description": "Acoustic single distributed globally across Spotify, Apple Music, YouTube Music, Amazon Music, Deezer, TIDAL, iHeartRadio, and Anghami (ISRC: QZP7F2646543)."
+        "description": "Acoustic single streaming globally across major platforms (ISRC: QZP7F2646543)."
       }
     ],
     "futurePlatforms": [
@@ -40,9 +40,23 @@
     "handle": "@shahriyarsojibhasan",
     "channelId": "UCUJ720FHLbYMbqOE7rmbY6A",
     "channelUrl": "https://www.youtube.com/@shahriyarsojibhasan",
-    "intro": "Acoustic sessions, vocal covers, and project videos shared on @shahriyarsojibhasan.",
+    "intro": "Original instrumentals, Bengali lyrics videos, and acoustic covers on @shahriyarsojibhasan.",
     "categories": ["All", "Music & Covers", "Tech & Dev", "Creative"],
     "videos": [
+      {
+        "id": "pD1nsskA_4s",
+        "title": "Midnight in Bogura — Shahriyar Sojib Hasan | Original Ambient Instrumental",
+        "category": "Music & Covers",
+        "publishedAt": "2026-12-11",
+        "description": "Original 78 BPM ambient & acoustic instrumental composed in D Minor (ISRC: NL9KR2184292)."
+      },
+      {
+        "id": "CqCd1QEUDcE",
+        "title": "Shesh Bikeler Chithi (শেষ বিকেলের চিঠি) — Shahriyar Sojib Hasan | Official Bengali Lyrics Video",
+        "category": "Music & Covers",
+        "publishedAt": "2026-12-07",
+        "description": "Official Bengali lyrics video for Shesh Bikeler Chithi."
+      },
       {
         "id": "HPbzyGW6DzU",
         "title": "Mon Befana | মন বেফানা | Cover Song | Shahriyar Sojib Hasan",
