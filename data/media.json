@@ -12,7 +12,11 @@
         "type": "Single",
         "status": "Released",
         "plannedDate": "2026-12-13",
-        "description": "Original 78 BPM ambient instrumental in D Minor (ISRC: NL9KR2184292)."
+        "artwork": "/assets/music/midnight-in-bogura.webp",
+        "description": "Original 78 BPM ambient instrumental in D Minor (ISRC: NL9KR2184292).",
+        "spotifyUrl": "https://open.spotify.com/artist/792iZJYACHncEl7bp0pqbP",
+        "deezerUrl": "https://www.deezer.com/album/1167711142",
+        "youtubeMusicUrl": "https://www.youtube.com/watch?v=pD1nsskA_4s"
       },
       {
         "id": "mon-befana",
@@ -20,7 +24,11 @@
         "type": "Single",
         "status": "Released",
         "plannedDate": "2026-12-12",
-        "description": "Acoustic single streaming globally across major platforms (ISRC: QZP7F2646543)."
+        "artwork": "/assets/music/mon-befana.webp",
+        "description": "Acoustic single streaming globally across major platforms (ISRC: QZP7F2646543).",
+        "spotifyUrl": "https://open.spotify.com/artist/792iZJYACHncEl7bp0pqbP",
+        "appleMusicUrl": "https://music.apple.com/us/album/mon-befana/6842632575?i=6842632579",
+        "youtubeMusicUrl": "https://www.youtube.com/watch?v=HPbzyGW6DzU"
       }
     ],
     "futurePlatforms": [
