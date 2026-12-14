@@ -25,6 +25,10 @@
 - [YouTube Music](https://music.youtube.com/@shahriyarsojibhasan): Official YouTube Music artist channel.
 - [Deezer](https://www.deezer.com/en/artist/431408281): Official Deezer Artist profile (`431408281`).
 - [Amazon Music](https://music.amazon.com/artists/B0HTM33ZC5): Official Amazon Music Artist profile (`B0HTM33ZC5`).
+- [TIDAL](https://tidal.com/artist/shahriyar-sojib-hasan/91480127): Official TIDAL Artist profile (`91480127`).
+- [SoundCloud](https://soundcloud.com/shahriyarsojibhasan): Official SoundCloud profile (`@shahriyarsojibhasan`).
+- [iHeartRadio](https://www.iheart.com/artist/shahriyar-sojib-hasan-53443329/): Official iHeartRadio Artist profile (`53443329`).
+- [Anghami](https://play.anghami.com/artist/31068617): Official Anghami Artist profile (`31068617`).
 - [GitHub](https://github.com/shahriyarsojibhasan): Open-source repositories including ResultSniper-BD, DuoVista PDF Viewer, WiFi Charger Controller, and Shahriyar Live TV.
 - [Google Knowledge Graph](https://www.google.com/search?kgmid=/g/11_22mhvtv): Claimed official entity (`kgmid: /g/11_22mhvtv`).
 - [Wikidata](https://www.wikidata.org/wiki/Q142407400): Structured knowledge graph entity (`Q142407400`).

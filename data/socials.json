@@ -218,5 +218,49 @@
     "verified": true,
     "includeInSameAs": true,
     "active": true
+  },
+  {
+    "id": "tidal",
+    "platform": "TIDAL",
+    "handle": "Shahriyar Sojib Hasan",
+    "url": "https://tidal.com/artist/shahriyar-sojib-hasan/91480127",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "soundcloud",
+    "platform": "SoundCloud",
+    "handle": "@shahriyarsojibhasan",
+    "url": "https://soundcloud.com/shahriyarsojibhasan",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "iheart",
+    "platform": "iHeartRadio",
+    "handle": "Shahriyar Sojib Hasan",
+    "url": "https://www.iheart.com/artist/shahriyar-sojib-hasan-53443329/",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
+  },
+  {
+    "id": "anghami",
+    "platform": "Anghami",
+    "handle": "Shahriyar Sojib Hasan",
+    "url": "https://play.anghami.com/artist/31068617",
+    "icon": "music",
+    "category": "media",
+    "verified": true,
+    "includeInSameAs": true,
+    "active": true
   }
 ]
