@@ -10,12 +10,12 @@
   "website": "https://shahriyarsojibhasan.top/",
   "codingSince": 2020,
   "heroBadge": "Bogura, Bangladesh",
-  "heroSummary": "I build web applications, Android apps, and practical AI tools from Bogura, Bangladesh. Writing code since 2020, I founded Shahriyar Labs to ship independent products like Relicx and Shahriyar Tools. Outside of software, I publish books on Amazon, record acoustic music on YouTube, and explore Linux, security, and blockchain systems.",
+  "heroSummary": "I build privacy-first web utilities, serverless apps, IoT hardware systems, and practical AI tools from Bogura, Bangladesh. Coding since 2020, I lead Shahriyar Labs and ship products including Shahriyar Tools, ResultSniper-BD, DuoVista PDF Viewer, WiFi Charger Controller, and Shahriyar Live TV — alongside releasing original music globally, publishing on Amazon, and building indie Android experiences.",
   "aboutHeadline": "From taking apart circuits to building independent software and creative work",
   "aboutLead": "Developer, writer, entrepreneur, music artist, and founder of Shahriyar Labs based in Bogura, Bangladesh.",
   "aboutParagraphs": [
     "My habit of figuring out how things work started around age seven or eight, opening old household electronics and tracing wires just to see why something stopped working. That same curiosity carried directly into programming when I wrote my first code in 2020.",
-    "Most of my time goes into building and shipping independent software: full-stack web apps, Android builds, and practical AI-assisted tools. Through Shahriyar Labs, my small studio and venture, I work on story-driven mobile games like Relicx alongside free browser utilities at Shahriyar Tools and ResultSniper-BD.",
+    "Most of my time goes into building and shipping independent software: client-side web utilities at Shahriyar Tools and DuoVista PDF Viewer, serverless systems like ResultSniper-BD, edge media players like Shahriyar Live TV, and IoT firmware, alongside indie mobile work under Shahriyar Labs.",
     "Outside engineering, I write poetry and technical notes with books published on Amazon, record unplugged acoustic covers on YouTube (@shahriyarsojibhasan) while preparing original music, and spend spare hours studying Linux, ethical cybersecurity, OSINT, and blockchain systems.",
     "I like building tools that stay fast, honest, and genuinely useful rather than chasing noise."
   ],
@@ -35,7 +35,7 @@
       "badge": "Founder",
       "type": "professional",
       "icon": "layers",
-      "description": "Running Shahriyar Labs independently to ship Relicx, Shahriyar Tools, and small focused software products."
+      "description": "Running Shahriyar Labs independently to ship browser utilities, software tools, AI workflows, and interactive Android projects."
     },
     {
       "id": "writing-publishing",
@@ -73,7 +73,7 @@
     "email": "shahriyarlabs@gmail.com",
     "playConsoleDeveloperId": "",
     "playConsoleUrl": "",
-    "description": "Shahriyar Labs is my independent game and software studio in Bogura, Bangladesh. It operates as its own studio for story-driven Android games like Relicx (The Last Relic) and browser tools such as Shahriyar Tools."
+    "description": "Shahriyar Labs is my independent software and game studio in Bogura, Bangladesh, building privacy-first browser platforms like Shahriyar Tools alongside serverless tools, edge utilities, and indie Android projects like Relicx."
   },
   "journey": [
     {
@@ -101,7 +101,7 @@
       "year": "2026 – Present",
       "badge": "Ventures & Creative",
       "title": "Shahriyar Labs, AI Building & Publishing",
-      "description": "Building independent products under Shahriyar Labs (Relicx, Shahriyar Tools), working with AI-assisted engineering, publishing on Amazon, and recording acoustic sessions on YouTube.",
+      "description": "Building flagship web utilities (Shahriyar Tools, DuoVista PDF Viewer, ResultSniper-BD), edge streaming systems, ESP8266 IoT controllers, releasing music globally on Spotify & Apple Music, and publishing on Amazon.",
       "highlights": ["Shahriyar Labs", "AI Tools", "Amazon Books", "YouTube & Music"]
     }
   ]

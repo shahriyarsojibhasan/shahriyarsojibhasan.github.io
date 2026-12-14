@@ -5,7 +5,24 @@
     "isDistributed": true,
     "bio": "Outside software, I compose original ambient and acoustic instrumentals and record unplugged acoustic covers from Bogura, Bangladesh. My artist catalog is available globally across Spotify, Apple Music, YouTube Music, Amazon Music, Deezer, TIDAL, SoundCloud, iHeartRadio, and Anghami.",
     "distributionNote": "Official artist profiles are live across major global streaming platforms under Shahriyar Sojib Hasan.",
-    "upcomingReleases": [],
+    "upcomingReleases": [
+      {
+        "id": "midnight-in-bogura",
+        "title": "Midnight in Bogura",
+        "type": "Single",
+        "status": "Released",
+        "plannedDate": "2026-12-13",
+        "description": "Original 78 BPM ambient and acoustic instrumental composed in D Minor (ISRC: NL9KR2184292). Streaming on Spotify, Deezer, and global platforms."
+      },
+      {
+        "id": "mon-befana",
+        "title": "Mon Befana",
+        "type": "Single",
+        "status": "Released",
+        "plannedDate": "2026-12-12",
+        "description": "Acoustic single distributed globally across Spotify, Apple Music, YouTube Music, Amazon Music, Deezer, TIDAL, iHeartRadio, and Anghami (ISRC: QZP7F2646543)."
+      }
+    ],
     "futurePlatforms": [
       { "id": "spotify", "name": "Spotify", "url": "https://open.spotify.com/artist/792iZJYACHncEl7bp0pqbP", "status": "Live" },
       { "id": "apple-music", "name": "Apple Music", "url": "https://music.apple.com/us/artist/shahriyar-sojib-hasan/6842632577", "status": "Live" },

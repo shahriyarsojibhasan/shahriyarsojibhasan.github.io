@@ -1,42 +1,5 @@
 [
   {
-    "id": "relicx",
-    "slug": "relicx",
-    "name": "Relicx (The Last Relic)",
-    "title": "Relicx (The Last Relic) — Choice-Driven Fantasy RPG & Language Game",
-    "description": "A choice-driven fantasy text RPG built under Shahriyar Labs that blends atmospheric storytelling with interactive English vocabulary and reading quests.",
-    "longDescription": "Relicx (The Last Relic) is the flagship Android game created under Shahriyar Labs. Built for players who enjoy narrative RPGs and interactive learning, it combines branching fantasy choices, quests, and atmospheric worldbuilding with practical English vocabulary and reading comprehension practice.",
-    "category": "Games & Mobile Apps",
-    "organization": "Shahriyar Labs",
-    "role": "Founder & Lead Developer",
-    "status": "Live / Active Development",
-    "tags": ["Android", "Kotlin", "Interactive Fiction", "Game Design", "Shahriyar Labs"],
-    "language": "Kotlin / Android",
-    "stars": 0,
-    "forks": 0,
-    "updatedAt": "2026-11-20T00:00:00Z",
-    "repoUrl": "https://shahriyarlabs.web.app/",
-    "liveUrl": "https://shahriyarlabs.web.app/",
-    "officialUrl": "https://shahriyarlabs.web.app/",
-    "playStoreUrl": "",
-    "releaseType": "Shahriyar Labs Flagship",
-    "featured": true,
-    "screenshots": [
-      "https://shahriyarlabs.web.app/studio-banner.webp",
-      "https://shahriyarlabs.web.app/screenshots/screen-1.webp",
-      "https://shahriyarlabs.web.app/screenshots/screen-2.webp"
-    ],
-    "verifiedArchitecture": {
-      "tag": "SHAHRIYAR LABS // RELICX",
-      "runtime": "Native Android application developed and published by Shahriyar Labs",
-      "highlights": [
-        "Branching fantasy narrative engine where player choices shape quests and story outcomes.",
-        "Integrates vocabulary, reading comprehension, and grammar challenges naturally into gameplay.",
-        "Published under Shahriyar Labs (separate studio entity founded by Shahriyar Sojib Hasan)."
-      ]
-    }
-  },
-  {
     "id": "shahriyar-tools",
     "slug": "shahriyar-tools",
     "name": "SHAHRIYAR-TOOLS",
@@ -94,7 +57,7 @@
       "highlights": [
         "Supports subject-wise marks retrieval across 11 Bangladesh Education Boards.",
         "HMAC-SHA256 Signing: generates stateless verifiable QR codes on printable marksheets.",
-        "Cached lookups and single-page print layout designed for mobile and desktop."
+        "Cached result retrieval and single-page print layout designed for mobile and desktop."
       ]
     }
   },
@@ -214,6 +177,28 @@
     "featured": false
   },
   {
+    "id": "shahriyarsojibhasan-github-io",
+    "slug": "shahriyarsojibhasan-github-io",
+    "name": "shahriyarsojibhasan.github.io",
+    "title": "shahriyarsojibhasan.top — Official Personal Hub & 3D Identity Portal",
+    "description": "My personal brand hub, dynamic JSON-driven portfolio, interactive WebGL 3D point-cloud hero, and Schema.org Entity Graph.",
+    "longDescription": "Built with React, TypeScript, Vite, custom WebGL shaders, Cloudflare Workers backend, and a zero-code-change dynamic JSON content store connecting my software engineering, Shahriyar Labs, Amazon publishing, music, and YouTube work.",
+    "category": "Academic & Web Tools",
+    "organization": "Independent",
+    "role": "Creator & Full-Stack Engineer",
+    "status": "Live in Production",
+    "tags": ["React", "TypeScript", "Vite", "WebGL", "Schema.org SEO", "Cloudflare Workers"],
+    "language": "TypeScript",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-07T00:00:00Z",
+    "repoUrl": "https://github.com/shahriyarsojibhasan/shahriyarsojibhasan.github.io",
+    "liveUrl": "https://shahriyarsojibhasan.top/",
+    "officialUrl": "https://shahriyarsojibhasan.top/",
+    "releaseType": "Production Hub",
+    "featured": false
+  },
+  {
     "id": "facebook-bot",
     "slug": "facebook-bot",
     "name": "FACEBOOK-BOT",
@@ -302,25 +287,40 @@
     "featured": false
   },
   {
-    "id": "shahriyarsojibhasan-github-io",
-    "slug": "shahriyarsojibhasan-github-io",
-    "name": "shahriyarsojibhasan.github.io",
-    "title": "shahriyarsojibhasan.top — Official Personal Hub & 3D Identity Portal",
-    "description": "My personal brand hub, dynamic JSON-driven portfolio, interactive WebGL 3D point-cloud hero, and Schema.org Entity Graph.",
-    "longDescription": "Built with React, TypeScript, Vite, custom WebGL shaders, Cloudflare Workers backend, and a zero-code-change dynamic JSON content store connecting my software engineering, Shahriyar Labs, Amazon publishing, music, and YouTube work.",
-    "category": "Academic & Web Tools",
-    "organization": "Independent",
-    "role": "Creator & Full-Stack Engineer",
-    "status": "Live in Production",
-    "tags": ["React", "TypeScript", "Vite", "WebGL", "Schema.org SEO", "Cloudflare Workers"],
-    "language": "TypeScript",
+    "id": "relicx",
+    "slug": "relicx",
+    "name": "Relicx (The Last Relic)",
+    "title": "Relicx (The Last Relic) — Choice-Driven Fantasy RPG & Language Game",
+    "description": "A choice-driven fantasy text RPG built under Shahriyar Labs that blends atmospheric storytelling with interactive English vocabulary and reading quests.",
+    "longDescription": "Relicx (The Last Relic) is an independent Android game created under Shahriyar Labs. Built for players who enjoy narrative RPGs and interactive learning, it combines branching fantasy choices, quests, and atmospheric worldbuilding with practical English vocabulary and reading comprehension practice.",
+    "category": "Games & Mobile Apps",
+    "organization": "Shahriyar Labs",
+    "role": "Founder & Lead Developer",
+    "status": "In Development",
+    "tags": ["Android", "Kotlin", "Interactive Fiction", "Game Design", "Shahriyar Labs"],
+    "language": "Kotlin / Android",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T00:00:00Z",
-    "repoUrl": "https://github.com/shahriyarsojibhasan/shahriyarsojibhasan.github.io",
-    "liveUrl": "https://shahriyarsojibhasan.top/",
-    "officialUrl": "https://shahriyarsojibhasan.top/",
-    "releaseType": "Production Hub",
-    "featured": false
+    "updatedAt": "2026-11-20T00:00:00Z",
+    "repoUrl": "https://shahriyarlabs.web.app/",
+    "liveUrl": "https://shahriyarlabs.web.app/",
+    "officialUrl": "https://shahriyarlabs.web.app/",
+    "playStoreUrl": "",
+    "releaseType": "Indie Android RPG",
+    "featured": false,
+    "screenshots": [
+      "https://shahriyarlabs.web.app/studio-banner.webp",
+      "https://shahriyarlabs.web.app/screenshots/screen-1.webp",
+      "https://shahriyarlabs.web.app/screenshots/screen-2.webp"
+    ],
+    "verifiedArchitecture": {
+      "tag": "SHAHRIYAR LABS // RELICX",
+      "runtime": "Native Android application developed by Shahriyar Labs",
+      "highlights": [
+        "Branching fantasy narrative engine where player choices shape quests and story outcomes.",
+        "Integrates vocabulary, reading comprehension, and grammar challenges naturally into gameplay.",
+        "Developed under Shahriyar Labs (separate studio entity founded by Shahriyar Sojib Hasan)."
+      ]
+    }
   }
 ]

@@ -99,12 +99,6 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://shahriyarsojibhasan.top/projects/relicx/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://shahriyarsojibhasan.top/projects/shahriyar-tools/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -141,6 +135,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://shahriyarsojibhasan.top/projects/shahriyarsojibhasan-github-io/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://shahriyarsojibhasan.top/projects/facebook-bot/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -165,9 +165,9 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://shahriyarsojibhasan.top/projects/shahriyarsojibhasan-github-io/</loc>
+    <loc>https://shahriyarsojibhasan.top/projects/relicx/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 </urlset>
