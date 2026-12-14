@@ -206,7 +206,7 @@
     "category": "media",
     "verified": true,
     "includeInSameAs": true,
-    "active": true
+    "active": false
   },
   {
     "id": "amazon-music",
@@ -228,7 +228,7 @@
     "category": "media",
     "verified": true,
     "includeInSameAs": true,
-    "active": true
+    "active": false
   },
   {
     "id": "soundcloud",
@@ -239,7 +239,7 @@
     "category": "media",
     "verified": true,
     "includeInSameAs": true,
-    "active": true
+    "active": false
   },
   {
     "id": "iheart",
@@ -250,7 +250,7 @@
     "category": "media",
     "verified": true,
     "includeInSameAs": true,
-    "active": true
+    "active": false
   },
   {
     "id": "anghami",
@@ -261,6 +261,6 @@
     "category": "media",
     "verified": true,
     "includeInSameAs": true,
-    "active": true
+    "active": false
   }
 ]
