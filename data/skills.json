@@ -33,8 +33,7 @@
         "context": "Async Python services, exam marksheet parsers, stream validators, and build audit scripts.",
         "usedIn": [
           { "name": "RESULTSNIPER-BD", "slug": "resultsniper-bd" },
-          { "name": "SHAHRIYAR-LIVE-TV", "slug": "shahriyar-live-tv" },
-          { "name": "SHAHRIYAR-WIFI-CRACK", "slug": "shahriyar-wifi-crack" }
+          { "name": "SHAHRIYAR-LIVE-TV", "slug": "shahriyar-live-tv" }
         ]
       },
       {
@@ -72,8 +71,7 @@
         "context": "Fast client-side browser utilities, dark-mode CSS token systems, and mobile-first layouts.",
         "usedIn": [
           { "name": "Shahriyar Tools", "slug": "shahriyar-tools" },
-          { "name": "DUOVISTA-PDF-VIEWER", "slug": "duovista-pdf-viewer" },
-          { "name": "FACEBOOK-BOT", "slug": "facebook-bot" }
+          { "name": "DUOVISTA-PDF-VIEWER", "slug": "duovista-pdf-viewer" }
         ]
       },
       {
@@ -175,7 +173,6 @@
         "practiceType": "Shipped",
         "context": "Event-driven scripts, local process supervisors, and scheduled CI stream checks.",
         "usedIn": [
-          { "name": "FACEBOOK-BOT", "slug": "facebook-bot" },
           { "name": "SHAHRIYAR-LIVE-TV", "slug": "shahriyar-live-tv" },
           { "name": "001", "slug": "001" }
         ]
@@ -193,10 +190,7 @@
         "level": "Regular",
         "practiceType": "Shipped",
         "context": "Daily command-line work, portable Linux/Termux tools, and local test environments.",
-        "usedIn": [
-          { "name": "SHAHRIYAR-WIFI-CRACK", "slug": "shahriyar-wifi-crack" },
-          { "name": "SHAHRIYAR-BOMB", "slug": "shahriyar-bomb" }
-        ]
+        "usedIn": []
       },
       {
         "name": "Applied Cryptography & Web Guards",
@@ -213,9 +207,7 @@
         "level": "Research",
         "practiceType": "Research & Exploration",
         "context": "Independent study of open-source intelligence methods, wireless protocols, and controlled lab audits.",
-        "usedIn": [
-          { "name": "SHAHRIYAR-WIFI-CRACK", "slug": "shahriyar-wifi-crack" }
-        ]
+        "usedIn": []
       },
       {
         "name": "Blockchain & Crypto Analytics",
